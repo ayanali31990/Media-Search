@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const Navbar = () => {
+const NavBar = () => {
   return (
     <div className="flex justify-between items-center py-6 px-10 bg-(--c2) ">
       <Link to="/" className="font-medium text-2xl">
@@ -24,4 +24,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default NavBar;
